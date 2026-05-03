@@ -4,7 +4,7 @@
   "dependencies": {
     "firebase": "^7.2.1",
     "ms": "^2.1.2",
-    "next": "^9.1.2-canary.7",
+    "next": "^16.2.4",
     "nprogress": "^0.2.0",
     "react": "^16.10.2",
     "react-dom": "^16.10.2",
